@@ -1,86 +1,159 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-title-tr="OxLog – Destek" data-title-en="OxLog – Support">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OxLog – Destek / Support</title>
-<meta name="description" content="OxLog destek sayfası: sık sorulan sorular ve iletişim.">
+<meta name="description" content="OxLog destek sayfası: sık sorulan sorular ve iletişim. OxLog support: FAQ and contact.">
+<meta name="theme-color" content="#f5fafa">
 <link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
 <body>
-<main>
-  <header>
-    <img src="logo.png" alt="OxLog">
-    <span class="name">OxLog</span>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="40" height="40">OxLog</a>
+    <div class="bar-right">
+      <a class="bar-link" href="privacy.html" data-keep="privacy.html"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a>
+      <div class="seg" role="group" aria-label="Dil / Language">
+        <button type="button" data-set="tr" aria-pressed="true">TR</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </header>
-  <nav class="top">
-    <a href="#tr">Türkçe</a>
-    <a href="#en">English</a>
-    <a href="privacy.html">Gizlilik / Privacy</a>
-  </nav>
 
-  <section class="card" id="tr" lang="tr">
-    <h1>Destek</h1>
-    <p>OxLog; antrenman programlarınızı, ağırlıklarınızı, su ve kalori takibinizi tek yerde tutan reklamsız, hesapsız bir uygulamadır. Tüm verileriniz yalnızca telefonunuzda saklanır.</p>
+  <main>
+    <section class="hero">
+      <div>
+        <div data-l="tr" lang="tr">
+          <h1>Antrenman defterin, sadece telefonunda.</h1>
+          <p class="lead">OxLog; programlarını, setlerini, suyunu ve kalorini tek yerde tutar. Reklam yok, hesap yok, internet gerekmez. Bir sorun ya da önerin varsa yaz, okuyoruz.</p>
+          <a class="mail-btn" href="mailto:imerdev10@gmail.com?subject=OxLog">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            E-posta gönder
+          </a>
+          <span class="mail-note"><a href="mailto:imerdev10@gmail.com">imerdev10@gmail.com</a></span>
+        </div>
+        <div data-l="en" lang="en">
+          <h1>Your training log, kept on your phone.</h1>
+          <p class="lead">OxLog keeps your programs, sets, water and calories in one place. No ads, no account, no internet needed. If something’s wrong or you have an idea, write to us. We read every message.</p>
+          <a class="mail-btn" href="mailto:imerdev10@gmail.com?subject=OxLog">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            Send an email
+          </a>
+          <span class="mail-note"><a href="mailto:imerdev10@gmail.com">imerdev10@gmail.com</a></span>
+        </div>
+      </div>
 
-    <h2>Bize ulaşın</h2>
-    <p>Soru, hata bildirimi veya öneri için e-posta gönderin: <a class="mail" href="mailto:imerdev10@gmail.com">imerdev10@gmail.com</a></p>
+      <!-- Uygulamadaki antrenman ekranından örnek -->
+      <div class="log" aria-hidden="true">
+        <div class="log-head">
+          <span class="log-title"><span data-l="tr">Göğüs günü</span><span data-l="en">Chest day</span></span>
+          <span class="log-time">42:18</span>
+        </div>
+        <div class="ex">
+          <div class="ex-name">Bench press <span class="pr">🏆 <span data-l="tr">Rekor</span><span data-l="en">PR</span></span></div>
+          <div class="sets"><span class="set done">60 × 10</span><span class="set done">65 × 8</span><span class="set done">70 × 6</span></div>
+        </div>
+        <div class="ex">
+          <div class="ex-name"><span data-l="tr">Eğimli dambıl press</span><span data-l="en">Incline dumbbell press</span></div>
+          <div class="sets"><span class="set done">22 × 10</span><span class="set">22 × 10</span><span class="set">22 × 10</span></div>
+        </div>
+        <div class="ex">
+          <div class="ex-name">Cable fly</div>
+          <div class="sets"><span class="set">15 × 12</span><span class="set">15 × 12</span></div>
+        </div>
+      </div>
+    </section>
 
-    <h2>Sık sorulan sorular</h2>
+    <section class="cols" data-l="tr" lang="tr">
+      <h2>Sık sorulanlar</h2>
+      <div class="faq">
+        <details>
+          <summary>Yeni telefona nasıl geçerim?</summary>
+          <p>Eski telefonda Ayarlar → “Yedeği dışa aktar” ile dosyayı kendine gönder (WhatsApp, e-posta, Dosyalar). Yeni telefonda OxLog’u kurup Ayarlar → “Yedekten geri yükle” ile bu dosyayı seç. iCloud yedeğinden kurulan telefonlarda veriler genellikle kendiliğinden gelir.</p>
+        </details>
+        <details>
+          <summary>Uygulamayı silersem verilerim gider mi?</summary>
+          <p>Evet. Veriler sunucuda değil telefonunda tutulduğu için uygulamayı silmek tüm kayıtları da siler. Silmeden önce yedeği dışa aktar.</p>
+        </details>
+        <details>
+          <summary>Güncellemelerde verilerim kaybolur mu?</summary>
+          <p>Hayır. App Store güncellemeleri kayıtlarına dokunmaz.</p>
+        </details>
+        <details>
+          <summary>Bir programı nasıl silerim?</summary>
+          <p>Programlar listesinde herhangi bir programa basılı tut; kartlar titremeye başlar. Silmek istediğin programın köşesindeki “−” düğmesine dokun. Bitince sağ üstteki “Bitti”ye bas.</p>
+        </details>
+        <details>
+          <summary>Antrenman süresi nasıl tutuluyor?</summary>
+          <p>Bir programı açıp “Antrenmana başla”ya bastığında süre başlar; ilk seti işaretlediğinde de kendiliğinden başlar. Kaydettiğinde özet kartında toplam süreyi görürsün.</p>
+        </details>
+        <details>
+          <summary>Birimi, dili veya temayı nasıl değiştiririm?</summary>
+          <p>Sağ üstteki ayarlar simgesinden.</p>
+        </details>
+        <details>
+          <summary>Kalorileri uygulama mı hesaplıyor?</summary>
+          <p>Hayır. Yemek adını listeden seçebilir ya da kendin yazabilirsin; kaloriyi sen girersin.</p>
+        </details>
+      </div>
+    </section>
 
-    <p><strong>Yeni telefona nasıl geçerim?</strong><br>
-    Eski telefonda Ayarlar → “Yedeği dışa aktar” ile dosyayı kendinize gönderin (WhatsApp, e-posta, Dosyalar). Yeni telefonda OxLog’u kurup Ayarlar → “Yedekten geri yükle” ile bu dosyayı seçin. iCloud yedeğinden geri yüklediğiniz telefonlarda veriler genellikle otomatik gelir.</p>
+    <section class="cols" data-l="en" lang="en">
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details>
+          <summary>How do I move to a new phone?</summary>
+          <p>On your old phone, go to Settings → “Export backup” and send the file to yourself (WhatsApp, email, Files). On the new phone, install OxLog and choose Settings → “Restore from backup”. If you set up your new iPhone from an iCloud backup, your data usually comes along on its own.</p>
+        </details>
+        <details>
+          <summary>Will I lose my data if I delete the app?</summary>
+          <p>Yes. Your data lives on your phone, not on a server, so deleting the app deletes your records. Export a backup first.</p>
+        </details>
+        <details>
+          <summary>Will updates erase my data?</summary>
+          <p>No. App Store updates keep your records.</p>
+        </details>
+        <details>
+          <summary>How do I delete a program?</summary>
+          <p>Press and hold any program in the list until the cards start to jiggle, then tap the “−” on the program you want to remove. Tap “Done” at the top right when you’re finished.</p>
+        </details>
+        <details>
+          <summary>How is workout time tracked?</summary>
+          <p>Open a program and tap “Start workout” to start the timer. It also starts on its own when you check off your first set. When you save, the summary shows your total time.</p>
+        </details>
+        <details>
+          <summary>How do I change the unit, language or theme?</summary>
+          <p>Use the settings icon at the top right.</p>
+        </details>
+        <details>
+          <summary>Does the app calculate calories?</summary>
+          <p>No. You can pick a food name from the list or type your own, and you enter the calories.</p>
+        </details>
+      </div>
+    </section>
 
-    <p><strong>Uygulamayı silersem verilerim gider mi?</strong><br>
-    Evet. Veriler sunucuda değil telefonunuzda tutulduğu için uygulamayı silmek tüm kayıtları da siler. Silmeden önce yedeği dışa aktarın.</p>
+    <section class="cols" data-l="tr" lang="tr">
+      <h2>Gizlilik</h2>
+      <div class="prose">
+        <p>OxLog hiçbir kişisel veri toplamaz; girdiğin her şey yalnızca telefonunda kalır. Ayrıntılar <a href="privacy.html#tr">Gizlilik Politikası</a>’nda.</p>
+      </div>
+    </section>
+    <section class="cols" data-l="en" lang="en">
+      <h2>Privacy</h2>
+      <div class="prose">
+        <p>OxLog collects no personal data; everything you enter stays on your phone. Read the full <a href="privacy.html#en">Privacy Policy</a>.</p>
+      </div>
+    </section>
+  </main>
 
-    <p><strong>Güncellemelerde verilerim kaybolur mu?</strong><br>
-    Hayır. App Store güncellemeleri kayıtlarınıza dokunmaz.</p>
-
-    <p><strong>Bir programı nasıl silerim?</strong><br>
-    Programlar listesinde herhangi bir programa basılı tutun; kartlar titremeye başlar. Silmek istediğiniz programın köşesindeki “−” düğmesine dokunun. Bitirince sağ üstteki “Bitti”ye basın.</p>
-
-    <p><strong>Ağırlık birimini, dili veya temayı nasıl değiştiririm?</strong><br>
-    Sağ üstteki ayarlar simgesinden.</p>
-
-    <p><strong>Kalorileri uygulama mı hesaplıyor?</strong><br>
-    Hayır. Yemek adını listeden seçebilir ya da kendiniz yazabilirsiniz; kaloriyi siz girersiniz.</p>
-
-    <p class="muted">Gizlilik: OxLog hiçbir kişisel veri toplamaz. Ayrıntılar için <a href="privacy.html#tr">Gizlilik Politikası</a>.</p>
-  </section>
-
-  <section class="card" id="en" lang="en">
-    <h1>Support</h1>
-    <p>OxLog is an ad-free, account-free app for your workout programs, weights, water and calories, all in one place. All of your data stays on your phone.</p>
-
-    <h2>Contact us</h2>
-    <p>For questions, bug reports or suggestions, email: <a class="mail" href="mailto:imerdev10@gmail.com">imerdev10@gmail.com</a></p>
-
-    <h2>FAQ</h2>
-
-    <p><strong>How do I move to a new phone?</strong><br>
-    On your old phone, go to Settings → “Export backup” and send the file to yourself (WhatsApp, email, Files). On the new phone, install OxLog and choose Settings → “Restore from backup”. If you restore your new iPhone from an iCloud backup, your data usually comes along automatically.</p>
-
-    <p><strong>Will I lose my data if I delete the app?</strong><br>
-    Yes. Your data lives on your phone, not on a server, so deleting the app deletes your records. Export a backup first.</p>
-
-    <p><strong>Will updates erase my data?</strong><br>
-    No. App Store updates keep your records.</p>
-
-    <p><strong>How do I delete a program?</strong><br>
-    Press and hold any program in the list until the cards start to jiggle, then tap the “−” on the program you want to remove. Tap “Done” at the top right when finished.</p>
-
-    <p><strong>How do I change the weight unit, language or theme?</strong><br>
-    Use the settings icon at the top right.</p>
-
-    <p><strong>Does the app calculate calories?</strong><br>
-    No. You can pick a food name from the list or type your own, and you enter the calories.</p>
-
-    <p class="muted">Privacy: OxLog collects no personal data. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
-  </section>
-
-  <footer>© 2026 OxLog</footer>
-</main>
+  <footer>
+    <span>© 2026 OxLog</span>
+    <a href="privacy.html" data-keep="privacy.html"><span data-l="tr">Gizlilik Politikası</span><span data-l="en">Privacy Policy</span></a>
+  </footer>
+</div>
 </body>
 </html>
